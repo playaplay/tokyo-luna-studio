@@ -80,6 +80,7 @@ const galleryImages = [
             <li><strong>体验时长</strong>约 2-3 小时</li>
             <li><strong>完成时间</strong>当日完成并可直接带回</li>
             <li><strong>费用</strong>8,800 日元</li>
+            <li><strong>优惠</strong>双人同行，每人 500 日元 OFF</li>
           </ul>
           <div
             style="
@@ -128,7 +129,7 @@ const galleryImages = [
           <button
             class="btn btn-outline btn-sm"
             disabled
-            style="cursor: not-allowed; margin-top: auto"
+            style="cursor: not-allowed; margin-top: auto; background: #ccc"
           >
             暂不开放
           </button>

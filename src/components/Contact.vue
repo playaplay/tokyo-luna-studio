@@ -342,7 +342,7 @@ onMounted(() => {
             </div>
 
             <p class="field-desc font-caption">
-              开放时间：9:00-21:00（最晚18:00到店）
+              开放时间：9:00-22:00（最晚19:00到店）
             </p>
           </div>
 

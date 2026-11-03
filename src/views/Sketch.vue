@@ -113,6 +113,25 @@ const galleryImages = [
             >预约体验</a
           >
         </article>
+
+        <article class="pricing-card featured">
+          <h4>素描一对一课程</h4>
+          <ul class="pricing-meta">
+            <li><strong>时间</strong>约 3 小时</li>
+            <li><strong>费用</strong>12,000 日元</li>
+            <li>
+              <strong>关于预约</strong>
+              请在预约表单的留言中注明预约1v1课程，并同时填写其他联系方式（如微信等）。
+              我们会主动与您联系，确认时间并协调预约安排。
+            </li>
+          </ul>
+          <a
+            href="/?course=sketch-trial#contact-form"
+            class="btn btn-primary btn-sm"
+          >
+            预约体验
+          </a>
+        </article>
       </div>
     </div>
   </section>
